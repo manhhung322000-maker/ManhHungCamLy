@@ -64,8 +64,8 @@ window.CONFIG = {
 
 
   /* ---------- Cô dâu & chú rể ---------- */
-  bride: "Cẩm Ly",
-  groom: "Mạnh Hùng",
+  bride: "Mạnh Hùng",
+  groom: "Cẩm Ly",
   invite: "Trân trọng kính mời bạn đến dự lễ thành hôn của chúng tôi",
 
   /* ---------- Nhà gái ---------- */
