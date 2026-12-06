@@ -64,8 +64,8 @@ window.CONFIG = {
 
 
   /* ---------- Cô dâu & chú rể ---------- */
-  bride: "Mạnh Hùng",
-  groom: "Cẩm Ly",
+  bride: "Cẩm Ly",
+  groom: "Mạnh Hùng",
   invite: "Trân trọng kính mời bạn đến dự lễ thành hôn của chúng tôi",
 
   /* ---------- Nhà gái ---------- */
@@ -153,12 +153,21 @@ window.CONFIG = {
      bankCode: mã ngân hàng để tự tạo QR (VCB, TCB, MB, ACB, BIDV, VPB, TPB, CTG, STB, VIB, SHB, AGRIBANK...)
      qr: đường dẫn ảnh QR của bạn (vd "qr-chure.png"); để trống = tự tạo QR từ bankCode + account (cần có mạng).
      Cần thêm tài khoản thứ ba thì chép thêm một cặp { } nữa. */
+  gifts:[{ label: "Mừng cưới chú rể", bankName: "MB bank", bankCode: "MB", account: "99999322000", owner: "NGUYEN MANH HUNG", qr: "qr.png" }],
+  giftMemo: "Mung cuoi",        // nội dung chuyển khoản gợi ý trong QR (để trống nếu không cần)
+  giftTitle: "Hộp quà mừng",
+  giftHint: "Nhấn để mở",
+  giftThanks: "Sự hiện diện của quý khách là niềm vinh hạnh của gia đình chúng tôi!",
+  giftQrNote: "Quét mã QR để chuyển khoản",
+  giftBank: "Ngân hàng", giftAcc: "Số tài khoản", giftOwner: "Chủ tài khoản",
+  giftCopy: "Sao chép", giftCopied: "Đã sao chép",
+  giftDownload: "Lưu ảnh QR",
   /* ---------- LỜI CẢM ƠN CUỐI THIỆP (ảnh + chữ) ----------
      Để thankPhoto trống "" = ẩn cả khối này. */
   thankPhoto: "camon.jpg",
   thankTitle: "",
   thankText: "Chúng mình thật sự trân quý tình cảm yêu thương mà bạn đã dành cho gia đình. Với chúng mình, sự có mặt của bạn trong ngày trọng đại là niềm vui lớn và cũng là món quà ý nghĩa nhất. Xin chân thành cảm ơn và rất mong được đón tiếp bạn trong ngày chung đôi của hai chúng mình❤",
-  thankFoot: "Mạnh Hùng & Cẩm Ly ",
+  thankFoot: "Cẩm Ly & Mạnh Hùng",
   thankFontTitle: "Great Vibes",          // chữ "Thank you"
   thankFontText:  "Great Vibes",     // đoạn lời cảm ơn
   thankFontFoot:  "Cormorant Garamond",   // dòng nghiêng nhỏ cuối
